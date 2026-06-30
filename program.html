@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Build your program — Forge Coaching</title>
+<meta name="description" content="Answer three questions and get a sample weekly plan and recommended package, tailored to your goal and schedule.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a href="index.html" class="brand">Forge</a>
+  <button class="nav-toggle" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="program.html">Program</a>
+    <a href="transformations.html">Transformations</a>
+    <a href="contact.html">Book</a>
+  </nav>
+</header>
+
+<div class="builder-progress" style="width: 0%;"></div>
+
+<main class="builder">
+
+  <button class="q-back btn btn-ghost" style="display:none;">← Back</button>
+
+  <section class="q-screen active" data-key="goal">
+    <p class="q-index">Question 1 of 3</p>
+    <h2>What's your main goal?</h2>
+    <div class="q-options">
+      <button class="q-option" data-value="Strength">Strength</button>
+      <button class="q-option" data-value="Weight Loss">Weight Loss</button>
+      <button class="q-option" data-value="Endurance">Endurance</button>
+    </div>
+  </section>
+
+  <section class="q-screen" data-key="frequency">
+    <p class="q-index">Question 2 of 3</p>
+    <h2>How many days a week can you train?</h2>
+    <div class="q-options">
+      <button class="q-option" data-value="2-3">2–3</button>
+      <button class="q-option" data-value="4-5">4–5</button>
+      <button class="q-option" data-value="6+">6+</button>
+    </div>
+  </section>
+
+  <section class="q-screen" data-key="style">
+    <p class="q-index">Question 3 of 3</p>
+    <h2>Preferred training style?</h2>
+    <div class="q-options">
+      <button class="q-option" data-value="In-person">In-person</button>
+      <button class="q-option" data-value="Online">Online</button>
+      <button class="q-option" data-value="Hybrid">Hybrid</button>
+    </div>
+  </section>
+
+  <section class="q-results">
+    <p class="eyebrow">Your sample plan</p>
+    <h2>Built for <span data-result="goal">—</span>, <span data-result="frequency">—</span> days a week.</h2>
+
+    <div class="plan-card">
+      <div class="plan-row"><span class="k">Split</span><span class="v" data-result="split">—</span></div>
+      <div class="plan-row"><span class="k">Focus</span><span class="v" data-result="focus">—</span></div>
+      <div class="plan-row"><span class="k">Format</span><span class="v" data-result="style">—</span></div>
+    </div>
+
+    <p style="max-width: 48ch; color: var(--ink-dim); margin-bottom: 2rem;" data-result="summary"></p>
+
+    <div class="plan-price"><span data-result="price">$0</span> <span>/ month, recommended package</span></div>
+
+    <a href="contact.html" class="btn btn-accent">Book this plan</a>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-row">
+    <h2 class="footer-headline">Not sure yet? Talk it through with a coach first.</h2>
+    <div class="footer-meta">
+      <a href="contact.html">Book a session →</a>
+      <a href="mailto:hello@forgecoaching.example">hello@forgecoaching.example</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span data-year></span> Forge Coaching</span>
+    <span>Based in-studio &amp; online</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/program.js"></script>
+</body>
+</html>

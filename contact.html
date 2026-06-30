@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book a session — Forge Coaching</title>
+<meta name="description" content="Choose a session type, pick an available time slot, and confirm with Forge Coaching.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a href="index.html" class="brand">Forge</a>
+  <button class="nav-toggle" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="program.html">Program</a>
+    <a href="transformations.html">Transformations</a>
+    <a href="contact.html">Book</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="booking-intro wrap">
+    <p class="eyebrow">Book a session</p>
+    <h1>Pick a type,<br>then a time.</h1>
+  </section>
+
+  <div class="saved-goal-banner">
+    <div class="inner">
+      <p>Carried over from your program: <strong data-prefill="goal"></strong> · <span data-prefill="split"></span> · <span data-prefill="price"></span></p>
+    </div>
+  </div>
+
+  <section class="wrap section" style="padding-top: 0;">
+    <div class="booking-grid">
+
+      <div>
+        <div class="field-group">
+          <span class="field-label">Session type</span>
+          <div class="session-types">
+            <button type="button" class="session-type" data-value="1:1">1:1</button>
+            <button type="button" class="session-type" data-value="Group">Group</button>
+            <button type="button" class="session-type" data-value="Online">Online</button>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <span class="field-label">Available the next 7 days</span>
+          <div class="day-columns" id="day-columns"></div>
+          <p class="selected-slot-summary"></p>
+        </div>
+      </div>
+
+      <div>
+        <form class="booking-form" id="booking-form" action="https://formspree.io/f/yourFormId" method="POST">
+          <span class="field-label">Your details</span>
+
+          <input type="hidden" id="field-session-type" name="Session type">
+          <input type="hidden" id="field-slot" name="Selected slot">
+
+          <div class="field-group">
+            <input type="text" name="Name" placeholder="Full name" required>
+          </div>
+          <div class="field-group">
+            <input type="email" name="Email" placeholder="Email address" required>
+          </div>
+          <div class="field-group">
+            <input type="tel" name="Phone" placeholder="Phone (optional)">
+          </div>
+          <div class="field-group">
+            <input type="text" id="field-package" name="Program package" placeholder="Program / package (optional)">
+          </div>
+          <div class="field-group">
+            <textarea name="Notes" placeholder="Anything we should know before your first session?"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-accent">Confirm booking</button>
+          <p class="form-status"></p>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-row">
+    <h2 class="footer-headline">Questions before you book?</h2>
+    <div class="footer-meta">
+      <a href="mailto:hello@forgecoaching.example">hello@forgecoaching.example</a>
+      <a href="tel:+10000000000">+1 (000) 000-0000</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span data-year></span> Forge Coaching</span>
+    <span>Based in-studio &amp; online</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/booking.js"></script>
+</body>
+</html>

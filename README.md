@@ -4,6 +4,10 @@ A marketing website for Forge Coaching — custom strength, weight loss, and end
 
 Built as a static, framework-free site: plain HTML, CSS, and vanilla JavaScript.
 
+## Live Demo
+
+https://pushpiyush.github.io/forge-coaching/
+
 ## Pages
 
 | Page | Description |
